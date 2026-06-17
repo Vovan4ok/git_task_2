@@ -2,9 +2,9 @@ Line 1 modified from git_1 folder2
 Line 2 modified from git_1
 Line 3 modified from git_1
 Line 4
-Line 5
+Line 5 modified from git_1 folder1
 Line 6 modified from git_1
 Line 7 modified from git_1
-Line 8
+Line 8 modified from git_1 folder1
 Line 9 modified from git_1 folder2
-Line 10
+Line 10 modified from git_1 folder1
