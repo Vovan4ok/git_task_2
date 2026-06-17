@@ -3,8 +3,8 @@ Line 2 modified from git_1
 Line 3 modified from git_1
 Line 4
 Line 5
-Line 6
-Line 7
+Line 6 modified from git_1
+Line 7 modified from git_1
 Line 8
 Line 9
 Line 10
